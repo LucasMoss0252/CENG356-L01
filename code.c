@@ -20,9 +20,9 @@ struct Account {
 int main()
 {
 
-    struct Account account;
+    struct Account account; // create the account instance for measurement
     
-    printf("Size of account_number: %d bytes\n", sizeof(account.account_number));
+    printf("Size of account_number: %d bytes\n", sizeof(account.account_number)); // measuring the variables of the struct
     printf("Size of account_type: %d bytes\n", sizeof(account.account_type));
     printf("Size of last_name: %d bytes\n", sizeof(account.last_name));
     printf("Size of first_name: %d bytes\n", sizeof(account.first_name));
@@ -30,7 +30,7 @@ int main()
     printf("Size of reserved: %d bytes\n\n", sizeof(account.reserved));
     
     char ch;
-    printf("Size of char: %d bytes\n", sizeof(ch));
+    printf("Size of char: %d bytes\n", sizeof(ch)); // Measures the size of a actual value, not a pointer.
     
     short a;
     printf("Size of short: %d bytes\n", sizeof(a));
@@ -45,16 +45,16 @@ int main()
     printf("Size of double: %d bytes\n", sizeof(d));
     
     int *intpointer;
-    printf("Size of intpointer: %d bytes\n", sizeof(intpointer));
+    printf("Size of intpointer: %d bytes\n", sizeof(intpointer)); // Measure the size of the pointer.
     // same for all of them because the pointer is decided
     // by the bits ofthe system
     // (64 bits for 64 bit system, aka 8 bytes, 32 for 32, or 4 bytes)
     
-    printf("Size of Account: %d bytes\n", sizeof(struct Account));
+    printf("Size of Account: %d bytes\n", sizeof(struct Account)); // Measure the size the struct takes up in memory
     
     struct Account *accountPointer;
     
-    printf("Size of pointer to Account: %d bytes\n", sizeof(accountPointer));
+    printf("Size of pointer to Account: %d bytes\n", sizeof(accountPointer)); // measure the account pointer (same as above)
     
     
 
